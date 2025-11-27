@@ -1,4 +1,4 @@
 package com.sena.nuevoxd.presentation.user
 
-class userViewModel {
+class pokemonUiState {
 }
